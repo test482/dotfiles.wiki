@@ -35,5 +35,5 @@ crlf_file_num=$(git --git-dir=$HOME/.config/.dotfiles/ --work-tree=$HOME ls-file
 if test $crlf_file_num -ne 0; then
   echo "错误：有文件包含 CRLF 换行符。"
   exit 1
-fi' > $HOME/.config/.dotfiles/hooks/pre-commit
+fi' > $HOME/.config/.dotfiles/hooks/pre-commit && chmod +x $HOME/.config/.dotfiles/hooks/pre-commit
 ```
